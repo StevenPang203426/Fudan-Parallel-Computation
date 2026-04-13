@@ -1,0 +1,9 @@
+# WordCount MapReduce项目依赖
+
+# Flink相关依赖（Flink实现需要）
+apache-flink>=1.15.0
+
+# 性能分析工具（可选）
+# memory-profiler>=0.60.0
+# line-profiler>=3.5.0
+
